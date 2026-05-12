@@ -1,0 +1,211 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    padding: 20px;
+}
+
+.weather-container{
+    width: 400px;
+    background-color: white;
+    border-radius: 20px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.2);
+}
+
+.weather-container h1{
+    margin-bottom: 25px;
+    color: #333;
+}
+
+.search-box{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.search-box input{
+    flex: 1;
+    padding: 12px;
+    border: 2px solid #4facfe;
+    border-radius: 10px;
+    outline: none;
+    font-size: 16px;
+}
+
+.search-box button{
+    padding: 12px 18px;
+    border: none;
+    background-color: #4facfe;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.search-box button:hover{
+    background-color: #2196f3;
+}
+
+.weather-card{
+    margin-top: 20px;
+}
+
+.weather-icon{
+    width: 120px;
+    margin: 15px 0;
+}
+
+#temp{
+    font-size: 50px;
+    color: #222;
+}
+
+#condition{
+    font-size: 22px;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.details{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.detail-box{
+    flex: 1;
+    background-color: #f3f3f3;
+    padding: 15px;
+    border-radius: 15px;
+}
+
+.detail-box h4{
+    margin-bottom: 10px;
+    color: #444;
+}
+
+.detail-box p{
+    font-size: 18px;
+    color: #111;
+}
+/* Theme Button */
+
+#themeBtn{
+    margin-bottom: 20px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* Dark Mode */
+
+.dark-mode{
+    background: linear-gradient(to right, #141e30, #243b55);
+}
+
+.dark-mode .weather-container{
+    background-color: #1f1f1f;
+    color: white;
+}
+
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode h3,
+.dark-mode h4,
+.dark-mode p{
+    color: white;
+}
+
+.dark-mode .detail-box{
+    background-color: #333;
+}
+
+.dark-mode input{
+    background-color: #222;
+    color: white;
+    border: 2px solid #555;
+}
+
+.dark-mode input::placeholder{
+    color: #bbb;
+}
+
+.dark-mode button{
+    background-color: #444;
+    color: white;
+}
+
+.dark-mode button:hover{
+    background-color: #666;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media screen and (max-width: 768px){
+
+    .weather-container{
+        width: 90%;
+        padding: 25px;
+    }
+
+    #temp{
+        font-size: 42px;
+    }
+
+    .weather-icon{
+        width: 100px;
+    }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media screen and (max-width: 480px){
+
+    .weather-container{
+        width: 100%;
+        padding: 20px;
+    }
+
+    .search-box{
+        flex-direction: column;
+    }
+
+    .search-box button{
+        width: 100%;
+    }
+
+    #temp{
+        font-size: 36px;
+    }
+
+    #condition{
+        font-size: 18px;
+    }
+
+    .details{
+        flex-direction: column;
+    }
+
+    .weather-icon{
+        width: 80px;
+    }
+}
